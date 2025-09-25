@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PRISM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-circles">
+    <div class="bg-circle c1"></div>
+    <div class="bg-circle c2"></div>
+    <div class="bg-circle c3"></div>
+    <div class="bg-circle c4"></div>
+    <div class="bg-circle c5"></div>
+    <div class="bg-circle c6"></div>
+  </div>
+  <div class="container">
+    <h1 style = "">Microplastic Content</h1>
+    <div>
+      <div>Amount Detected:</div>
+      <div class="value" id="amount">--</div>
+    </div>
+    <div>
+      <div>Type:</div>
+      <div class="type" id="type">--</div>
+    </div>
+  <button id="refreshBtn">Refresh</button>
+    <div class="status" id="status">Connecting to sensor...</div>
+    <div style="margin-top:2em;">
+      <canvas id="historyChart" width="350" height="120" style="background:#f0f6fa;border-radius:6px;"></canvas>
+    </div>
+  </div>
+  <script>
+  <script src="main.js"></script>
+  </script>
+</body>
+</html>
